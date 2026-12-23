@@ -5,14 +5,13 @@
 - [Directorio Postgres](#directorio-postgres)
 - [Directorio MySQL](#directorio-mysql)
 
-
 ## Notas Aclaratorias (Importante)
 
 Las bases de datos presentes en este repositorio son unicamente para uso en ambiente de desarrollo, por ningun motivo deben ser usadas en producción
 
 ## Corriendo bases de datos con docker
 
-1. Es necesario tener instalado docker desktop y debe estár corriendo
+1. Es necesario tener instalado docker desktop, o docker cli y debe estár corriendo el servicio de docker
 
 2. Dirigirse hacia la carpeta donde se encuentra el `docker-compose.yml` de la base de datos que necesite
 
@@ -31,3 +30,10 @@ Dentro de este directorio se encuentra el docker compose para la base de datos p
 ## Directorio MySQL
 
 Dentro de este directorio se encuentra el docker compose para la base de datos MySQL, cuenta con un volumen para dicha base de datos
+
+## Directorio OracleDatabase
+
+Dentro de este directorio se encuentra el docker compose para la base de datos Oracle, cuenta con un volumen especificado para dicha base de datos.
+
+En caso de que ocurra un error provocado porque no existe la ruta especificada para el volumen se debe crear la siguiente ruta `/opt/oracle/oradata` ya que es aquí donde se almacenaran los datos de la base de datos. (este directorio unicamente funcionará en usuarios de sistema operativo Linux).
+
